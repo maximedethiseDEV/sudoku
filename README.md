@@ -12,5 +12,5 @@ docker build -t sudoku . && docker run -d -p 8080:8080 sudoku
 - Open in your browser: http://localhost:8080/api/game
 
 ## Purpose
-- Training to Jakarta EE Web Profile (Peristence, CDI, REST) implementation
+- Training to Jakarta EE Web Profile (Peristence, CDI, REST) implementations
 - Java Collections
